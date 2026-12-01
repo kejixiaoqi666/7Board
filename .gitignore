@@ -1,0 +1,10 @@
+/target/
+*.log
+.env
+.env.*
+.Codex/
+.cargo-test-output.txt
+node_modules/
+dist/
+__pycache__/
+*.pyc

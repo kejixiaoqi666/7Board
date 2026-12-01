@@ -1,0 +1,47 @@
+/* 商业页（PlanPage / OrderPage）共享样式，与 dashboard.css 观感一致。 */
+.commerce-page { max-width: 960px; }
+.commerce-card.n-card { margin-top: 20px; border-radius: 6px; }
+.commerce-card .n-card__header { font-size: 18px; font-weight: 600; }
+.commerce-card .n-card__content { font-size: 16px; line-height: 25.6px; }
+.commerce-blocked { margin-top: 16px; }
+.commerce-card .commerce-blocked:first-child { margin-top: 0; }
+.commerce-empty { padding: 48px 0; }
+.commerce-descriptions { margin-top: 4px; }
+.commerce-descriptions .n-descriptions-item__label { white-space: nowrap; }
+
+/* 套餐列表 */
+.plan-grid { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.plan-card.n-card { border-radius: 6px; display: flex; flex-direction: column; }
+.plan-card .n-card__content { flex: 1; display: flex; flex-direction: column; }
+.plan-card .plan-content { flex: 1; margin: 8px 0 12px; color: #7c8999; font-size: 14px; line-height: 20px; }
+.plan-transfer { font-size: 16px; font-weight: 600; }
+.plan-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.plan-price { margin: 12px 0; font-size: 20px; font-weight: 600; color: #316c72; }
+
+/* 套餐详情 */
+.period-title { margin: 20px 0 10px; font-size: 16px; font-weight: 600; }
+.period-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.order-form { margin-top: 20px; }
+.coupon-actions { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.order-summary { margin-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.order-total { font-size: 18px; }
+.order-total strong { font-size: 22px; color: #316c72; }
+
+/* 订单列表 */
+.order-list.n-list { margin-top: 16px; }
+.order-list .n-list-item { padding: 12px 20px; }
+.order-list .n-list-item__main { min-width: 0; }
+.order-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.order-main { min-width: 0; flex: 1 1 0; }
+.order-plan { display: flex; align-items: center; gap: 8px; font-size: 16px; line-height: 24px; }
+.order-meta { margin-top: 4px; color: #7c8999; font-size: 13px; line-height: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.order-amount { flex-shrink: 0; font-size: 18px; font-weight: 600; color: #316c72; }
+
+/* 订单详情 */
+.commerce-actions { margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+@media (max-width: 767px) {
+  .commerce-card.n-card { margin-top: 4px; }
+  .plan-grid { grid-template-columns: 1fr; gap: 8px; }
+  .order-row { align-items: flex-start; }
+}

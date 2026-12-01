@@ -1,0 +1,27 @@
+[Unit]
+Description=7Board PostgreSQL-native candidate
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=7board
+Group=7board
+WorkingDirectory=/opt/7board-native
+EnvironmentFile=-/etc/7board-native.env
+Environment=SEVENBOARD_BIND=127.0.0.1:18121
+Environment=SEVENBOARD_DB_MIGRATE=false
+Environment=SEVENBOARD_DB_MAX_CONNECTIONS=4
+ExecStart=/opt/7board-native/sevenboard
+Restart=on-failure
+RestartSec=3s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/7board-native /var/log/7board-native
+MemoryMax=384M
+TasksMax=256
+
+[Install]
+WantedBy=multi-user.target

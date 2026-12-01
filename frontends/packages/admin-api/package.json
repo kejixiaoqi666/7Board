@@ -1,0 +1,11 @@
+{
+  "name": "@sevenboard/admin-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "7Board native /api/v1 admin API client (source-only SDK, consumed directly as TS source by Vite/TS workspaces)",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "sideEffects": false
+}

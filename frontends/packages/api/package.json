@@ -1,0 +1,11 @@
+{
+  "name": "@sevenboard/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "7Board public account API client (source-only SDK, consumed directly as TS source by Vite/TS workspaces)",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "sideEffects": false
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@sevenboard/user",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@sevenboard/api": "0.1.0",
+    "@vicons/carbon": "0.13.0",
+    "@vicons/ionicons5": "0.13.0",
+    "naive-ui": "2.45.3",
+    "vue": "3.5.44"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@vitejs/plugin-vue": "6.0.10",
+    "typescript": "6.0.3",
+    "vite": "8.3.4",
+    "vue-tsc": "3.3.13"
+  }
+}

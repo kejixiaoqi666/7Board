@@ -1,0 +1,5214 @@
+{
+  "contract": "WP-CONTRACT-1",
+  "current_registration_source": {
+    "path": "src/native_app.rs",
+    "registration_count": 108,
+    "registrations": [
+      {
+        "handler": "ez_theme_page",
+        "line": 393,
+        "methods": [
+          "GET"
+        ],
+        "path": "/",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_audit_events",
+        "line": 429,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/audit",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_capabilities",
+        "line": 427,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/capabilities",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_certificates",
+        "line": 522,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/certificates",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_fabric_nodes",
+        "line": 523,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/fabric/logical-nodes",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "fabric_node_detail",
+        "line": 524,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/fabric/logical-nodes/{logical_id}",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "runtime_heartbeat",
+        "line": 528,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/fabric/runtime/heartbeat",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_traffic_batch",
+        "line": 533,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/fabric/traffic/batches",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_login",
+        "line": 422,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_logout",
+        "line": 423,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/logout",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_me",
+        "line": 424,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/me",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_nodes",
+        "line": 504,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/nodes",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "create_node",
+        "line": 504,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/nodes",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "get_node",
+        "line": 505,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/nodes/{logical_id}",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "update_node",
+        "line": 505,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/nodes/{logical_id}",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "create_node_member",
+        "line": 509,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/nodes/{logical_id}/members",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_orders",
+        "line": 519,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/orders",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "order_action",
+        "line": 520,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/orders/{trade_no}/action",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_plans",
+        "line": 518,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/plans",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "save_plan",
+        "line": 518,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/plans",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_protocols",
+        "line": 430,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/protocols",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_schema",
+        "line": 428,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/schema",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_subscriptions",
+        "line": 521,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/subscriptions",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_summary",
+        "line": 425,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/summary",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "admin_traffic_summary",
+        "line": 426,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/traffic/summary",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "list_users",
+        "line": 513,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/admin/users",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "update_user_status",
+        "line": 514,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/admin/users/{user_id}/status",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_login",
+        "line": 432,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/auth/login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_logout",
+        "line": 433,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/auth/logout",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_me",
+        "line": 434,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/auth/me",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_register",
+        "line": 431,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/auth/register",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "client_subscribe",
+        "line": 503,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/client/subscribe",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_comm_config",
+        "line": 450,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/guest/comm/config",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_guest_plan_fetch",
+        "line": 451,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/guest/plan/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "meta",
+        "line": 404,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/meta",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "node_certificate_report",
+        "line": 538,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/node/certificates/report",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "node_config_pull",
+        "line": 537,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/node/config/pull",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "traffic_batch",
+        "line": 532,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/node/traffic/batches",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_forget",
+        "line": 465,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/auth/forget",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_get_quick_login_url",
+        "line": 466,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/auth/getQuickLoginUrl",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_login",
+        "line": 464,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/auth/login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_login_with_mail_link",
+        "line": 470,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/auth/loginWithMailLink",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_register",
+        "line": 463,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/auth/register",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_token2_login",
+        "line": 474,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/passport/auth/token2Login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_pv",
+        "line": 482,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/comm/pv",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_send_email_verify",
+        "line": 478,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/passport/comm/sendEmailVerify",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_alive",
+        "line": 419,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/server/UniProxy/alive",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_alivelist",
+        "line": 420,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/server/UniProxy/alivelist",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_config",
+        "line": 416,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/server/UniProxy/config",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_push",
+        "line": 418,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/server/UniProxy/push",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_status",
+        "line": 421,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/server/UniProxy/status",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_users_endpoint",
+        "line": 417,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/server/UniProxy/user",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_change_password",
+        "line": 462,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/changePassword",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_me",
+        "line": 437,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/checkLogin",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_comm_config",
+        "line": 449,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/comm/config",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_active_sessions",
+        "line": 441,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/getActiveSession",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_get_subscribe",
+        "line": 438,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/getSubscribe",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_user_info",
+        "line": 435,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/info",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_knowledge_fetch",
+        "line": 453,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/knowledge/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_knowledge_categories",
+        "line": 454,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/knowledge/getCategory",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_notice_fetch",
+        "line": 452,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/notice/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_plan_fetch",
+        "line": 448,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/plan/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_remove_active_session",
+        "line": 442,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/removeActiveSession",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_reset_security",
+        "line": 439,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/resetSecurity",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_traffic_log",
+        "line": 447,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/stat/getTrafficLog",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_ticket_close",
+        "line": 461,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/ticket/close",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_ticket_fetch",
+        "line": 458,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v1/user/ticket/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_ticket_reply",
+        "line": 460,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/ticket/reply",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_ticket_save",
+        "line": 459,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/ticket/save",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_user_update",
+        "line": 446,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v1/user/update",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_forget",
+        "line": 485,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/auth/forget",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_get_quick_login_url",
+        "line": 486,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/auth/getQuickLoginUrl",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_login",
+        "line": 484,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/auth/login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_login_with_mail_link",
+        "line": 490,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/auth/loginWithMailLink",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_register",
+        "line": 483,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/auth/register",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_token2_login",
+        "line": 494,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/passport/auth/token2Login",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_pv",
+        "line": 502,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/comm/pv",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "passport_send_email_verify",
+        "line": 498,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/passport/comm/sendEmailVerify",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_config",
+        "line": 412,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/server/config",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_handshake",
+        "line": 409,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/server/handshake",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_machine_nodes",
+        "line": 411,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/server/machine/nodes",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_status",
+        "line": 415,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/server/machine/status",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_report",
+        "line": 414,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/server/report",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_traffic_batch",
+        "line": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/server/traffic/batches",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "legacy_users_endpoint",
+        "line": 413,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/server/user",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_user_info",
+        "line": 436,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/user/info",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_reset_security",
+        "line": 440,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/user/resetSecurity",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_drop",
+        "line": 382,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/drop",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_fetch",
+        "line": 376,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_get_category",
+        "line": 377,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/getCategory",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_save",
+        "line": 381,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/save",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_show",
+        "line": 383,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/show",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_knowledge_sort",
+        "line": 384,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/knowledge/sort",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_drop",
+        "line": 373,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/notice/drop",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_fetch",
+        "line": 370,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/{admin_path}/notice/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_save",
+        "line": 371,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/notice/save",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_show",
+        "line": 374,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/notice/show",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_sort",
+        "line": 375,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/notice/sort",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_notice_update",
+        "line": 372,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/notice/update",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_ticket_close",
+        "line": 390,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/ticket/close",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_ticket_fetch",
+        "line": 385,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v2/{admin_path}/ticket/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_ticket_fetch_post",
+        "line": 385,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/ticket/fetch",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "xboard_admin_ticket_reply",
+        "line": 389,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/v2/{admin_path}/ticket/reply",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "healthz",
+        "line": 402,
+        "methods": [
+          "GET"
+        ],
+        "path": "/healthz",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "readyz",
+        "line": 403,
+        "methods": [
+          "GET"
+        ],
+        "path": "/readyz",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "user_page",
+        "line": 401,
+        "methods": [
+          "GET"
+        ],
+        "path": "/user",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "ws_admin",
+        "line": 405,
+        "methods": [
+          "GET"
+        ],
+        "path": "/ws/admin",
+        "source": "src/native_app.rs"
+      },
+      {
+        "handler": "ws_node",
+        "line": 406,
+        "methods": [
+          "GET"
+        ],
+        "path": "/ws/node",
+        "source": "src/native_app.rs"
+      }
+    ],
+    "sha256": "8717cc5c39e7063df5d6a621a8ed17070ec1346aea597b7732b1876bf22c8cf9"
+  },
+  "generator": "tools/contracts/xboard_route_contract.py",
+  "inventory": {
+    "console_tasks": {
+      "command_files": [
+        "app/Console/Commands/BackupDatabase.php",
+        "app/Console/Commands/CheckCommission.php",
+        "app/Console/Commands/CheckOrder.php",
+        "app/Console/Commands/CheckServer.php",
+        "app/Console/Commands/CheckTicket.php",
+        "app/Console/Commands/CheckTrafficExceeded.php",
+        "app/Console/Commands/CleanupOnlineStatus.php",
+        "app/Console/Commands/ClearUser.php",
+        "app/Console/Commands/HookList.php",
+        "app/Console/Commands/MigrateFromV2b.php",
+        "app/Console/Commands/NodeWebSocketServer.php",
+        "app/Console/Commands/ResetLog.php",
+        "app/Console/Commands/ResetPassword.php",
+        "app/Console/Commands/ResetTraffic.php",
+        "app/Console/Commands/ResetUser.php",
+        "app/Console/Commands/SendRemindMail.php",
+        "app/Console/Commands/Test.php",
+        "app/Console/Commands/XboardInstall.php",
+        "app/Console/Commands/XboardRollback.php",
+        "app/Console/Commands/XboardStatistics.php",
+        "app/Console/Commands/XboardUpdate.php"
+      ],
+      "plugin_schedule_status": "UNVERIFIED",
+      "scheduled_commands": [
+        "check:commission",
+        "check:order",
+        "check:ticket",
+        "check:traffic-exceeded",
+        "cleanup:online-status",
+        "horizon:snapshot",
+        "reset:log",
+        "reset:traffic",
+        "send:remindMail",
+        "xboard:statistics"
+      ],
+      "source": "app/Console/Kernel.php",
+      "status": "VERIFIED"
+    },
+    "payment_drivers": {
+      "enabled_runtime_drivers": "UNVERIFIED (database/plugin enablement is runtime state)",
+      "mechanism_status": "VERIFIED",
+      "plugins_core_payment_configs": [
+        {
+          "code": "alipay_f2f",
+          "source": "plugins-core/AlipayF2f/config.json"
+        },
+        {
+          "code": "btcpay",
+          "source": "plugins-core/Btcpay/config.json"
+        },
+        {
+          "code": "coinbase",
+          "source": "plugins-core/Coinbase/config.json"
+        },
+        {
+          "code": "coin_payments",
+          "source": "plugins-core/CoinPayments/config.json"
+        },
+        {
+          "code": "epay",
+          "source": "plugins-core/Epay/config.json"
+        },
+        {
+          "code": "mgate",
+          "source": "plugins-core/Mgate/config.json"
+        }
+      ],
+      "resolution": "PaymentService -> enabled payment plugins -> HookManager available_payment_methods",
+      "source": [
+        "app/Services/PaymentService.php",
+        "app/Services/Plugin/PluginManager.php",
+        "app/Contracts/PaymentInterface.php"
+      ],
+      "status": "UNVERIFIED"
+    },
+    "plugin_dynamic_routes": {
+      "enabled_runtime_routes": "UNVERIFIED (enabled plugin rows and user plugin tree are runtime/input state)",
+      "mechanism": "enabled plugins load plugins/{Code}/routes/web.php and routes/api.php at runtime",
+      "mechanism_status": "VERIFIED",
+      "route_files_present": [],
+      "source": "app/Services/Plugin/PluginManager.php",
+      "status": "UNVERIFIED"
+    },
+    "theme_assets": {
+      "files_observed": [
+        "public/theme/.gitignore",
+        "storage/theme/.gitignore",
+        "theme/.gitignore",
+        "theme/Xboard/assets/images/background.svg",
+        "theme/Xboard/assets/umi.js",
+        "theme/Xboard/config.json",
+        "theme/Xboard/dashboard.blade.php",
+        "theme/Xboard/env.example.js",
+        "theme/Xboard/env.js",
+        "theme/Xboard/index.html"
+      ],
+      "mechanism": "ThemeService resolves theme/ then storage/theme/, and copies selected theme to public/theme/",
+      "runtime_selection_status": "UNVERIFIED",
+      "source": [
+        "app/Services/ThemeService.php",
+        "routes/web.php"
+      ],
+      "status": "VERIFIED"
+    }
+  },
+  "legacy_reference": {
+    "path": "src/legacy_xboard_main.rs",
+    "sha256": "121cf7c163afd945734468cdedb3786f41bf8b099a0eacd6286fc37dcde6427d",
+    "status": "REFERENCE_ONLY"
+  },
+  "routes": [
+    {
+      "controller": "Closure",
+      "group": "web",
+      "handler": "inline",
+      "legacy_reference": "PRESENT",
+      "line": 22,
+      "method": "GET",
+      "middleware": [
+        "web"
+      ],
+      "path": "/",
+      "registration": "REGISTERED",
+      "registration_handler": "ez_theme_page",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "routes/web.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Client\\AppController",
+      "group": "api/v1/client",
+      "handler": "getConfig",
+      "legacy_reference": "PRESENT",
+      "line": 19,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "client"
+      ],
+      "path": "/api/v1/client/app/getConfig",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ClientRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Client\\AppController",
+      "group": "api/v1/client",
+      "handler": "getVersion",
+      "legacy_reference": "PRESENT",
+      "line": 20,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "client"
+      ],
+      "path": "/api/v1/client/app/getVersion",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ClientRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Client\\ClientController",
+      "group": "api/v1/client",
+      "handler": "subscribe",
+      "legacy_reference": "PRESENT",
+      "line": 17,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "client"
+      ],
+      "path": "/api/v1/client/subscribe",
+      "registration": "REGISTERED",
+      "registration_handler": "client_subscribe",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/ClientRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Guest\\CommController",
+      "group": "api/v1/guest",
+      "handler": "config",
+      "legacy_reference": "PRESENT",
+      "line": 24,
+      "method": "GET",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/guest/comm/config",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_comm_config",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/GuestRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Guest\\PaymentController",
+      "group": "api/v1/guest",
+      "handler": "notify",
+      "legacy_reference": "PRESENT",
+      "line": 22,
+      "method": "GET",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/guest/payment/notify/{method}/{uuid}",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/GuestRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Guest\\PaymentController",
+      "group": "api/v1/guest",
+      "handler": "notify",
+      "legacy_reference": "PRESENT",
+      "line": 22,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/guest/payment/notify/{method}/{uuid}",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/GuestRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Guest\\PlanController",
+      "group": "api/v1/guest",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 18,
+      "method": "GET",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/guest/plan/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_guest_plan_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/GuestRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Guest\\TelegramController",
+      "group": "api/v1/guest",
+      "handler": "webhook",
+      "legacy_reference": "PRESENT",
+      "line": 20,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/guest/telegram/webhook",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/GuestRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "forget",
+      "legacy_reference": "PRESENT",
+      "line": 19,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/forget",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_forget",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "getQuickLoginUrl",
+      "legacy_reference": "PRESENT",
+      "line": 20,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/getQuickLoginUrl",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_get_quick_login_url",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "login",
+      "legacy_reference": "PRESENT",
+      "line": 17,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/login",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_login",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "loginWithMailLink",
+      "legacy_reference": "PRESENT",
+      "line": 21,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/loginWithMailLink",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_login_with_mail_link",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "register",
+      "legacy_reference": "PRESENT",
+      "line": 16,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/register",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_register",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v1/passport",
+      "handler": "token2Login",
+      "legacy_reference": "PRESENT",
+      "line": 18,
+      "method": "GET",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/auth/token2Login",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_token2_login",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\CommController",
+      "group": "api/v1/passport",
+      "handler": "pv",
+      "legacy_reference": "PRESENT",
+      "line": 24,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/comm/pv",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_pv",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\CommController",
+      "group": "api/v1/passport",
+      "handler": "sendEmailVerify",
+      "legacy_reference": "PRESENT",
+      "line": 23,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v1/passport/comm/sendEmailVerify",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_send_email_verify",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\ShadowsocksTidalabController",
+      "group": "api/v1/server/ShadowsocksTidalab",
+      "handler": "submit",
+      "legacy_reference": "PRESENT",
+      "line": 33,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server:shadowsocks"
+      ],
+      "path": "/api/v1/server/ShadowsocksTidalab/submit",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\ShadowsocksTidalabController",
+      "group": "api/v1/server/ShadowsocksTidalab",
+      "handler": "user",
+      "legacy_reference": "PRESENT",
+      "line": 32,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server:shadowsocks"
+      ],
+      "path": "/api/v1/server/ShadowsocksTidalab/user",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\TrojanTidalabController",
+      "group": "api/v1/server/TrojanTidalab",
+      "handler": "config",
+      "legacy_reference": "PRESENT",
+      "line": 39,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server:trojan"
+      ],
+      "path": "/api/v1/server/TrojanTidalab/config",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\TrojanTidalabController",
+      "group": "api/v1/server/TrojanTidalab",
+      "handler": "submit",
+      "legacy_reference": "PRESENT",
+      "line": 41,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server:trojan"
+      ],
+      "path": "/api/v1/server/TrojanTidalab/submit",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\TrojanTidalabController",
+      "group": "api/v1/server/TrojanTidalab",
+      "handler": "user",
+      "legacy_reference": "PRESENT",
+      "line": 40,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server:trojan"
+      ],
+      "path": "/api/v1/server/TrojanTidalab/user",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "alive",
+      "legacy_reference": "PRESENT",
+      "line": 24,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/alive",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_alive",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "alivelist",
+      "legacy_reference": "PRESENT",
+      "line": 25,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/alivelist",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_alivelist",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "config",
+      "legacy_reference": "PRESENT",
+      "line": 21,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/config",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_config",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "push",
+      "legacy_reference": "PRESENT",
+      "line": 23,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/push",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_push",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "status",
+      "legacy_reference": "PRESENT",
+      "line": 26,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/status",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_status",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v1/server/UniProxy",
+      "handler": "user",
+      "legacy_reference": "PRESENT",
+      "line": 22,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server"
+      ],
+      "path": "/api/v1/server/UniProxy/user",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_users_endpoint",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "changePassword",
+      "legacy_reference": "PRESENT",
+      "line": 30,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/changePassword",
+      "registration": "REGISTERED",
+      "registration_handler": "user_change_password",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "checkLogin",
+      "legacy_reference": "PRESENT",
+      "line": 34,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/checkLogin",
+      "registration": "REGISTERED",
+      "registration_handler": "user_me",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\CommController",
+      "group": "api/v1/user",
+      "handler": "config",
+      "legacy_reference": "PRESENT",
+      "line": 74,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/comm/config",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_comm_config",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\CommController",
+      "group": "api/v1/user",
+      "handler": "getStripePublicKey",
+      "legacy_reference": "PRESENT",
+      "line": 75,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/comm/getStripePublicKey",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\CouponController",
+      "group": "api/v1/user",
+      "handler": "check",
+      "legacy_reference": "PRESENT",
+      "line": 64,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/coupon/check",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "getActiveSession",
+      "legacy_reference": "PRESENT",
+      "line": 37,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/getActiveSession",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_active_sessions",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "getQuickLoginUrl",
+      "legacy_reference": "PRESENT",
+      "line": 36,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/getQuickLoginUrl",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "getStat",
+      "legacy_reference": "PRESENT",
+      "line": 33,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/getStat",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "getSubscribe",
+      "legacy_reference": "PRESENT",
+      "line": 32,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/getSubscribe",
+      "registration": "REGISTERED",
+      "registration_handler": "user_get_subscribe",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\GiftCardController",
+      "group": "api/v1/user",
+      "handler": "check",
+      "legacy_reference": "PRESENT",
+      "line": 66,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/gift-card/check",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\GiftCardController",
+      "group": "api/v1/user",
+      "handler": "detail",
+      "legacy_reference": "PRESENT",
+      "line": 69,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/gift-card/detail",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\GiftCardController",
+      "group": "api/v1/user",
+      "handler": "history",
+      "legacy_reference": "PRESENT",
+      "line": 68,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/gift-card/history",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\GiftCardController",
+      "group": "api/v1/user",
+      "handler": "redeem",
+      "legacy_reference": "PRESENT",
+      "line": 67,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/gift-card/redeem",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\GiftCardController",
+      "group": "api/v1/user",
+      "handler": "types",
+      "legacy_reference": "PRESENT",
+      "line": 70,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/gift-card/types",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "info",
+      "legacy_reference": "PRESENT",
+      "line": 29,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/info",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_user_info",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\InviteController",
+      "group": "api/v1/user",
+      "handler": "details",
+      "legacy_reference": "PRESENT",
+      "line": 52,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/invite/details",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\InviteController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 51,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/invite/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\InviteController",
+      "group": "api/v1/user",
+      "handler": "save",
+      "legacy_reference": "PRESENT",
+      "line": 50,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/invite/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\KnowledgeController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 77,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/knowledge/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_knowledge_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\KnowledgeController",
+      "group": "api/v1/user",
+      "handler": "getCategory",
+      "legacy_reference": "PRESENT",
+      "line": 78,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/knowledge/getCategory",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_knowledge_categories",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\NoticeController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 54,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/notice/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_notice_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "cancel",
+      "legacy_reference": "PRESENT",
+      "line": 46,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/cancel",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "check",
+      "legacy_reference": "PRESENT",
+      "line": 42,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/check",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "checkout",
+      "legacy_reference": "PRESENT",
+      "line": 41,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/checkout",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "detail",
+      "legacy_reference": "PRESENT",
+      "line": 43,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/detail",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 44,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "getPaymentMethod",
+      "legacy_reference": "PRESENT",
+      "line": 45,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/getPaymentMethod",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\OrderController",
+      "group": "api/v1/user",
+      "handler": "save",
+      "legacy_reference": "PRESENT",
+      "line": 40,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/order/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\PlanController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 48,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/plan/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_plan_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "removeActiveSession",
+      "legacy_reference": "PRESENT",
+      "line": 38,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/removeActiveSession",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_remove_active_session",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "resetSecurity",
+      "legacy_reference": "PRESENT",
+      "line": 28,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/resetSecurity",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_reset_security",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\ServerController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 62,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/server/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\StatController",
+      "group": "api/v1/user",
+      "handler": "getTrafficLog",
+      "legacy_reference": "PRESENT",
+      "line": 80,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/stat/getTrafficLog",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_traffic_log",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TelegramController",
+      "group": "api/v1/user",
+      "handler": "getBotInfo",
+      "legacy_reference": "PRESENT",
+      "line": 72,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/telegram/getBotInfo",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TicketController",
+      "group": "api/v1/user",
+      "handler": "close",
+      "legacy_reference": "PRESENT",
+      "line": 57,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/ticket/close",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_ticket_close",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TicketController",
+      "group": "api/v1/user",
+      "handler": "fetch",
+      "legacy_reference": "PRESENT",
+      "line": 59,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/ticket/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_ticket_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TicketController",
+      "group": "api/v1/user",
+      "handler": "reply",
+      "legacy_reference": "PRESENT",
+      "line": 56,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/ticket/reply",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_ticket_reply",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TicketController",
+      "group": "api/v1/user",
+      "handler": "save",
+      "legacy_reference": "PRESENT",
+      "line": 58,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/ticket/save",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_ticket_save",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\TicketController",
+      "group": "api/v1/user",
+      "handler": "withdraw",
+      "legacy_reference": "PRESENT",
+      "line": 60,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/ticket/withdraw",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "transfer",
+      "legacy_reference": "PRESENT",
+      "line": 35,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/transfer",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v1/user",
+      "handler": "update",
+      "legacy_reference": "PRESENT",
+      "line": 31,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v1/user/update",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_user_update",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V1/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Client\\AppController",
+      "group": "api/v2/client",
+      "handler": "getConfig",
+      "legacy_reference": "PRESENT",
+      "line": 16,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "client"
+      ],
+      "path": "/api/v2/client/app/getConfig",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ClientRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Client\\AppController",
+      "group": "api/v2/client",
+      "handler": "getVersion",
+      "legacy_reference": "PRESENT",
+      "line": 17,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "client"
+      ],
+      "path": "/api/v2/client/app/getVersion",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ClientRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "forget",
+      "legacy_reference": "PRESENT",
+      "line": 19,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/forget",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_forget",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "getQuickLoginUrl",
+      "legacy_reference": "PRESENT",
+      "line": 20,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/getQuickLoginUrl",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_get_quick_login_url",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "login",
+      "legacy_reference": "PRESENT",
+      "line": 17,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/login",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_login",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "loginWithMailLink",
+      "legacy_reference": "PRESENT",
+      "line": 21,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/loginWithMailLink",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_login_with_mail_link",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "register",
+      "legacy_reference": "PRESENT",
+      "line": 16,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/register",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_register",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\AuthController",
+      "group": "api/v2/passport",
+      "handler": "token2Login",
+      "legacy_reference": "PRESENT",
+      "line": 18,
+      "method": "GET",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/auth/token2Login",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_token2_login",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\CommController",
+      "group": "api/v2/passport",
+      "handler": "pv",
+      "legacy_reference": "PRESENT",
+      "line": 24,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/comm/pv",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_pv",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Passport\\CommController",
+      "group": "api/v2/passport",
+      "handler": "sendEmailVerify",
+      "legacy_reference": "PRESENT",
+      "line": 23,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/passport/comm/sendEmailVerify",
+      "registration": "REGISTERED",
+      "registration_handler": "passport_send_email_verify",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/PassportRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "alive",
+      "legacy_reference": "PRESENT",
+      "line": 24,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/alive",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "alivelist",
+      "legacy_reference": "PRESENT",
+      "line": 25,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/alivelist",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "config",
+      "legacy_reference": "PRESENT",
+      "line": 21,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/config",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_config",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Server\\ServerController",
+      "group": "api/v2/server",
+      "handler": "handshake",
+      "legacy_reference": "PRESENT",
+      "line": 19,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/handshake",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Server\\ServerController",
+      "group": "api/v2/server",
+      "handler": "handshake",
+      "legacy_reference": "PRESENT",
+      "line": 19,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/handshake",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_handshake",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Server\\MachineController",
+      "group": "api/v2/server/machine",
+      "handler": "nodes",
+      "legacy_reference": "PRESENT",
+      "line": 32,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/server/machine/nodes",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_machine_nodes",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Server\\MachineController",
+      "group": "api/v2/server/machine",
+      "handler": "status",
+      "legacy_reference": "PRESENT",
+      "line": 33,
+      "method": "POST",
+      "middleware": [
+        "api"
+      ],
+      "path": "/api/v2/server/machine/status",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_status",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "push",
+      "legacy_reference": "PRESENT",
+      "line": 23,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/push",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Server\\ServerController",
+      "group": "api/v2/server",
+      "handler": "report",
+      "legacy_reference": "PRESENT",
+      "line": 20,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/report",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_report",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "status",
+      "legacy_reference": "PRESENT",
+      "line": 26,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/status",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Server\\UniProxyController",
+      "group": "api/v2/server",
+      "handler": "user",
+      "legacy_reference": "PRESENT",
+      "line": 22,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "server.v2"
+      ],
+      "path": "/api/v2/server/user",
+      "registration": "REGISTERED",
+      "registration_handler": "legacy_users_endpoint",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/ServerRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v2/user",
+      "handler": "info",
+      "legacy_reference": "PRESENT",
+      "line": 17,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v2/user/info",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_user_info",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\User\\UserController",
+      "group": "api/v2/user",
+      "handler": "resetSecurity",
+      "legacy_reference": "PRESENT",
+      "line": 16,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "user"
+      ],
+      "path": "/api/v2/user/resetSecurity",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_reset_security",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/UserRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 37,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "getEmailTemplate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 39,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/getEmailTemplate",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "getThemeTemplate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 40,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/getThemeTemplate",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 38,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "setTelegramWebhook",
+      "legacy_reference": "UNVERIFIED",
+      "line": 41,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/setTelegramWebhook",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ConfigController",
+      "group": "api/v2/{secure_path}/config",
+      "handler": "testSendMail",
+      "legacy_reference": "UNVERIFIED",
+      "line": 42,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/config/testSendMail",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\CouponController",
+      "group": "api/v2/{secure_path}/coupon",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 183,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/coupon/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\CouponController",
+      "group": "api/v2/{secure_path}/coupon",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 181,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/coupon/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\CouponController",
+      "group": "api/v2/{secure_path}/coupon",
+      "handler": "generate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 182,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/coupon/generate",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\CouponController",
+      "group": "api/v2/{secure_path}/coupon",
+      "handler": "show",
+      "legacy_reference": "UNVERIFIED",
+      "line": 184,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/coupon/show",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\CouponController",
+      "group": "api/v2/{secure_path}/coupon",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 185,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/coupon/update",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "codes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 200,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/codes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "createTemplate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 194,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/create-template",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "deleteCode",
+      "legacy_reference": "UNVERIFIED",
+      "line": 204,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/delete-code",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "deleteTemplate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 196,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/delete-template",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "exportCodes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 202,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/export-codes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "generateCodes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 199,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/generate-codes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "statistics",
+      "legacy_reference": "UNVERIFIED",
+      "line": 210,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/statistics",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "templates",
+      "legacy_reference": "UNVERIFIED",
+      "line": 193,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/templates",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "toggleCode",
+      "legacy_reference": "UNVERIFIED",
+      "line": 201,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/toggle-code",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "types",
+      "legacy_reference": "UNVERIFIED",
+      "line": 211,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/types",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "updateCode",
+      "legacy_reference": "UNVERIFIED",
+      "line": 203,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/update-code",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "updateTemplate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 195,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/update-template",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\GiftCardController",
+      "group": "api/v2/{secure_path}/gift-card",
+      "handler": "usages",
+      "legacy_reference": "UNVERIFIED",
+      "line": 207,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/gift-card/usages",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 222,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/drop",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_drop",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 218,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "getCategory",
+      "legacy_reference": "UNVERIFIED",
+      "line": 219,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/getCategory",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_get_category",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 220,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/save",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_save",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "show",
+      "legacy_reference": "UNVERIFIED",
+      "line": 221,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/show",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_show",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\KnowledgeController",
+      "group": "api/v2/{secure_path}/knowledge",
+      "handler": "sort",
+      "legacy_reference": "UNVERIFIED",
+      "line": 223,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/knowledge/sort",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_knowledge_sort",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\MailTemplateController",
+      "group": "api/v2/{secure_path}/mail/template",
+      "handler": "get",
+      "legacy_reference": "UNVERIFIED",
+      "line": 50,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/mail/template/get",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\MailTemplateController",
+      "group": "api/v2/{secure_path}/mail/template",
+      "handler": "list",
+      "legacy_reference": "UNVERIFIED",
+      "line": 49,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/mail/template/list",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\MailTemplateController",
+      "group": "api/v2/{secure_path}/mail/template",
+      "handler": "reset",
+      "legacy_reference": "UNVERIFIED",
+      "line": 52,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/mail/template/reset",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\MailTemplateController",
+      "group": "api/v2/{secure_path}/mail/template",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 51,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/mail/template/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\MailTemplateController",
+      "group": "api/v2/{secure_path}/mail/template",
+      "handler": "test",
+      "legacy_reference": "UNVERIFIED",
+      "line": 53,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/mail/template/test",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 163,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/drop",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_drop",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 160,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_fetch",
+      "registration_methods": [
+        "GET"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 161,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/save",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_save",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "show",
+      "legacy_reference": "UNVERIFIED",
+      "line": 164,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/show",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_show",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "sort",
+      "legacy_reference": "UNVERIFIED",
+      "line": 165,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/sort",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_sort",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\NoticeController",
+      "group": "api/v2/{secure_path}/notice",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 162,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/notice/update",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_notice_update",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "assign",
+      "legacy_reference": "UNVERIFIED",
+      "line": 119,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/assign",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "cancel",
+      "legacy_reference": "UNVERIFIED",
+      "line": 121,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/cancel",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "detail",
+      "legacy_reference": "UNVERIFIED",
+      "line": 122,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/detail",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 117,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "paid",
+      "legacy_reference": "UNVERIFIED",
+      "line": 120,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/paid",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\OrderController",
+      "group": "api/v2/{secure_path}/order",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 118,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/order/update",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 234,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 230,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "getPaymentForm",
+      "legacy_reference": "UNVERIFIED",
+      "line": 232,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/getPaymentForm",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "getPaymentMethods",
+      "legacy_reference": "UNVERIFIED",
+      "line": 231,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/getPaymentMethods",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 233,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "show",
+      "legacy_reference": "UNVERIFIED",
+      "line": 235,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/show",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PaymentController",
+      "group": "api/v2/{secure_path}/payment",
+      "handler": "sort",
+      "legacy_reference": "UNVERIFIED",
+      "line": 236,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/payment/sort",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PlanController",
+      "group": "api/v2/{secure_path}/plan",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 62,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plan/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PlanController",
+      "group": "api/v2/{secure_path}/plan",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 60,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plan/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PlanController",
+      "group": "api/v2/{secure_path}/plan",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 61,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plan/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PlanController",
+      "group": "api/v2/{secure_path}/plan",
+      "handler": "sort",
+      "legacy_reference": "UNVERIFIED",
+      "line": 64,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plan/sort",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PlanController",
+      "group": "api/v2/{secure_path}/plan",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 63,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plan/update",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "getConfig",
+      "legacy_reference": "UNVERIFIED",
+      "line": 282,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/config",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "updateConfig",
+      "legacy_reference": "UNVERIFIED",
+      "line": 283,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/config",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "delete",
+      "legacy_reference": "UNVERIFIED",
+      "line": 277,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/delete",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "disable",
+      "legacy_reference": "UNVERIFIED",
+      "line": 281,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/disable",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "enable",
+      "legacy_reference": "UNVERIFIED",
+      "line": 280,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/enable",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "index",
+      "legacy_reference": "UNVERIFIED",
+      "line": 275,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/getPlugins",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "install",
+      "legacy_reference": "UNVERIFIED",
+      "line": 278,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/install",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "types",
+      "legacy_reference": "UNVERIFIED",
+      "line": 274,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/types",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "uninstall",
+      "legacy_reference": "UNVERIFIED",
+      "line": 279,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/uninstall",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "upgrade",
+      "legacy_reference": "UNVERIFIED",
+      "line": 284,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/upgrade",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\PluginController",
+      "group": "api/v2/{secure_path}/plugin",
+      "handler": "upload",
+      "legacy_reference": "UNVERIFIED",
+      "line": 276,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/plugin/upload",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\GroupController",
+      "group": "api/v2/{secure_path}/server/group",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 73,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/group/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\GroupController",
+      "group": "api/v2/{secure_path}/server/group",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 71,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/group/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\GroupController",
+      "group": "api/v2/{secure_path}/server/group",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 72,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/group/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 105,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 103,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "getToken",
+      "legacy_reference": "UNVERIFIED",
+      "line": 107,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/getToken",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "history",
+      "legacy_reference": "UNVERIFIED",
+      "line": 110,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/history",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "installCommand",
+      "legacy_reference": "UNVERIFIED",
+      "line": 108,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/installCommand",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "nodes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 109,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/nodes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "resetToken",
+      "legacy_reference": "UNVERIFIED",
+      "line": 106,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/resetToken",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\MachineController",
+      "group": "api/v2/{secure_path}/server/machine",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 104,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/machine/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "batchDelete",
+      "legacy_reference": "UNVERIFIED",
+      "line": 92,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/batchDelete",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "batchResetTraffic",
+      "legacy_reference": "UNVERIFIED",
+      "line": 95,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/batchResetTraffic",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "batchUpdate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 93,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/batchUpdate",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "copy",
+      "legacy_reference": "UNVERIFIED",
+      "line": 90,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/copy",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 89,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "generateEchKey",
+      "legacy_reference": "UNVERIFIED",
+      "line": 96,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/generateEchKey",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "getNodes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 86,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/getNodes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "resetTraffic",
+      "legacy_reference": "UNVERIFIED",
+      "line": 94,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/resetTraffic",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 88,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "sort",
+      "legacy_reference": "UNVERIFIED",
+      "line": 91,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/sort",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\ManageController",
+      "group": "api/v2/{secure_path}/server/manage",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 87,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/manage/update",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\RouteController",
+      "group": "api/v2/{secure_path}/server/route",
+      "handler": "drop",
+      "legacy_reference": "UNVERIFIED",
+      "line": 80,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/route/drop",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\RouteController",
+      "group": "api/v2/{secure_path}/server/route",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 78,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/route/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\Server\\RouteController",
+      "group": "api/v2/{secure_path}/server/route",
+      "handler": "save",
+      "legacy_reference": "UNVERIFIED",
+      "line": 79,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/server/route/save",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getOrder",
+      "legacy_reference": "UNVERIFIED",
+      "line": 149,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getOrder",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getOverride",
+      "legacy_reference": "UNVERIFIED",
+      "line": 145,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getOverride",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getRanking",
+      "legacy_reference": "UNVERIFIED",
+      "line": 151,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getRanking",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getServerLastRank",
+      "legacy_reference": "UNVERIFIED",
+      "line": 147,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getServerLastRank",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getServerYesterdayRank",
+      "legacy_reference": "UNVERIFIED",
+      "line": 148,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getServerYesterdayRank",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getStatRecord",
+      "legacy_reference": "UNVERIFIED",
+      "line": 152,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getStatRecord",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getStatUser",
+      "legacy_reference": "UNVERIFIED",
+      "line": 150,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getStatUser",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getStats",
+      "legacy_reference": "UNVERIFIED",
+      "line": 146,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getStats",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\StatController",
+      "group": "api/v2/{secure_path}/stat",
+      "handler": "getTrafficRank",
+      "legacy_reference": "UNVERIFIED",
+      "line": 153,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/stat/getTrafficRank",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\SystemController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "getAuditLog",
+      "legacy_reference": "UNVERIFIED",
+      "line": 248,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getAuditLog",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\SystemController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "getHorizonFailedJobs",
+      "legacy_reference": "UNVERIFIED",
+      "line": 247,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getHorizonFailedJobs",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "\\Laravel\\Horizon\\Http\\Controllers\\MasterSupervisorController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "index",
+      "legacy_reference": "UNVERIFIED",
+      "line": 246,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getQueueMasters",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\SystemController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "getQueueStats",
+      "legacy_reference": "UNVERIFIED",
+      "line": 244,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getQueueStats",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\SystemController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "getQueueWorkload",
+      "legacy_reference": "UNVERIFIED",
+      "line": 245,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getQueueWorkload",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\SystemController",
+      "group": "api/v2/{secure_path}/system",
+      "handler": "getSystemStatus",
+      "legacy_reference": "UNVERIFIED",
+      "line": 243,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/system/getSystemStatus",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ThemeController",
+      "group": "api/v2/{secure_path}/theme",
+      "handler": "delete",
+      "legacy_reference": "UNVERIFIED",
+      "line": 265,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/theme/delete",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ThemeController",
+      "group": "api/v2/{secure_path}/theme",
+      "handler": "getThemeConfig",
+      "legacy_reference": "UNVERIFIED",
+      "line": 267,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/theme/getThemeConfig",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ThemeController",
+      "group": "api/v2/{secure_path}/theme",
+      "handler": "getThemes",
+      "legacy_reference": "UNVERIFIED",
+      "line": 263,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/theme/getThemes",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ThemeController",
+      "group": "api/v2/{secure_path}/theme",
+      "handler": "saveThemeConfig",
+      "legacy_reference": "UNVERIFIED",
+      "line": 266,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/theme/saveThemeConfig",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\ThemeController",
+      "group": "api/v2/{secure_path}/theme",
+      "handler": "upload",
+      "legacy_reference": "UNVERIFIED",
+      "line": 264,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/theme/upload",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TicketController",
+      "group": "api/v2/{secure_path}/ticket",
+      "handler": "close",
+      "legacy_reference": "UNVERIFIED",
+      "line": 174,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/ticket/close",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_ticket_close",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TicketController",
+      "group": "api/v2/{secure_path}/ticket",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 172,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/ticket/fetch",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_ticket_fetch, xboard_admin_ticket_fetch_post",
+      "registration_methods": [
+        "GET",
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TicketController",
+      "group": "api/v2/{secure_path}/ticket",
+      "handler": "reply",
+      "legacy_reference": "UNVERIFIED",
+      "line": 173,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/ticket/reply",
+      "registration": "REGISTERED",
+      "registration_handler": "xboard_admin_ticket_reply",
+      "registration_methods": [
+        "POST"
+      ],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TrafficResetController",
+      "group": "api/v2/{secure_path}/traffic-reset",
+      "handler": "logs",
+      "legacy_reference": "UNVERIFIED",
+      "line": 291,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/traffic-reset/logs",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TrafficResetController",
+      "group": "api/v2/{secure_path}/traffic-reset",
+      "handler": "resetUser",
+      "legacy_reference": "UNVERIFIED",
+      "line": 294,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/traffic-reset/reset-user",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TrafficResetController",
+      "group": "api/v2/{secure_path}/traffic-reset",
+      "handler": "stats",
+      "legacy_reference": "UNVERIFIED",
+      "line": 292,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/traffic-reset/stats",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\TrafficResetController",
+      "group": "api/v2/{secure_path}/traffic-reset",
+      "handler": "userHistory",
+      "legacy_reference": "UNVERIFIED",
+      "line": 293,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/traffic-reset/user/{userId}/history",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "ban",
+      "legacy_reference": "UNVERIFIED",
+      "line": 135,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/ban",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "destroy",
+      "legacy_reference": "UNVERIFIED",
+      "line": 138,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/destroy",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "dumpCSV",
+      "legacy_reference": "UNVERIFIED",
+      "line": 133,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/dumpCSV",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "fetch",
+      "legacy_reference": "UNVERIFIED",
+      "line": 129,
+      "method": "ANY",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/fetch",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "generate",
+      "legacy_reference": "UNVERIFIED",
+      "line": 132,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/generate",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "getUserInfoById",
+      "legacy_reference": "UNVERIFIED",
+      "line": 131,
+      "method": "GET",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/getUserInfoById",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "resetSecret",
+      "legacy_reference": "UNVERIFIED",
+      "line": 136,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/resetSecret",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "sendMail",
+      "legacy_reference": "UNVERIFIED",
+      "line": 134,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/sendMail",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "setInviteUser",
+      "legacy_reference": "UNVERIFIED",
+      "line": 137,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/setInviteUser",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V2\\Admin\\UserController",
+      "group": "api/v2/{secure_path}/user",
+      "handler": "update",
+      "legacy_reference": "UNVERIFIED",
+      "line": 130,
+      "method": "POST",
+      "middleware": [
+        "api",
+        "admin",
+        "log"
+      ],
+      "path": "/api/v2/{secure_path}/user/update",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "app/Http/Routes/V2/AdminRoute.php"
+    },
+    {
+      "controller": "Closure",
+      "group": "web",
+      "handler": "inline",
+      "legacy_reference": "UNVERIFIED",
+      "line": 77,
+      "method": "GET",
+      "middleware": [
+        "web"
+      ],
+      "path": "/{secure_path}",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "routes/web.php"
+    },
+    {
+      "controller": "App\\Http\\Controllers\\V1\\Client\\ClientController",
+      "group": "web",
+      "handler": "subscribe",
+      "legacy_reference": "UNVERIFIED",
+      "line": 90,
+      "method": "GET",
+      "middleware": [
+        "web",
+        "client"
+      ],
+      "path": "/{subscribe_path}/{token}",
+      "registration": "UNREGISTERED",
+      "registration_handler": null,
+      "registration_methods": [],
+      "source": "routes/web.php"
+    }
+  ],
+  "source": {
+    "commit": "4f48e61a2cbc6db5338872b6bdb45ef954ec1256",
+    "root": "../xboard-reference-r35",
+    "route_files": [
+      "app/Http/Routes/V1/ClientRoute.php",
+      "app/Http/Routes/V1/GuestRoute.php",
+      "app/Http/Routes/V1/PassportRoute.php",
+      "app/Http/Routes/V1/ServerRoute.php",
+      "app/Http/Routes/V1/UserRoute.php",
+      "app/Http/Routes/V2/AdminRoute.php",
+      "app/Http/Routes/V2/ClientRoute.php",
+      "app/Http/Routes/V2/PassportRoute.php",
+      "app/Http/Routes/V2/ServerRoute.php",
+      "app/Http/Routes/V2/UserRoute.php",
+      "routes/web.php"
+    ],
+    "route_source_tree_sha256": "405026b815af239c588201b71df5a1ab25df100d64ece2b28890ec91c3b3aeb7"
+  },
+  "summary": {
+    "actual_route_count": 226,
+    "api_route_declaration_count": 221,
+    "baseline_221_match": true,
+    "methods": {
+      "ANY": 10,
+      "GET": 93,
+      "POST": 123
+    },
+    "registered_route_count": 67,
+    "route_declaration_count": 224,
+    "unregistered_route_count": 159,
+    "web_route_declaration_count": 3
+  }
+}

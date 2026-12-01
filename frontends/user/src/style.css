@@ -1,0 +1,22 @@
+html, body, #app { width: 100%; min-height: 100%; margin: 0; }
+body { font-family: 'Encode Sans Condensed', sans-serif; font-size: 16px; line-height: 1.6; }
+* { box-sizing: border-box; }
+.app-shell { width: 100%; min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; background: #f2f2f2 center / cover no-repeat; }
+.app-shell.is-dark { background-color: #292b2b; }
+.auth-card.n-card { width: 100%; max-width: 448px; margin: auto; border-radius: 6px; }
+.auth-content { padding: 24px; margin: 0; }
+.auth-content h1 { text-align: center; font-size: 36px; line-height: 40px; font-weight: 400; margin: .67em 0; color: #343a40; }
+.auth-content h5 { text-align: center; font-size: 14px; line-height: 20px; font-weight: 400; margin: 1.67em 0; color: #6c757d; }
+.auth-logo { text-align: center; }
+.auth-logo img { max-width: 100%; margin-bottom: 1em; }
+.field-row { width: 100%; margin-top: 20px; }
+.auth-submit.n-button { width: 100%; height: 36px; border-radius: 6px; font-size: 16px; line-height: 24px; }
+.auth-footer { display: flex; align-items: flex-start; justify-content: space-between; padding: 16px 24px; color: #6b7280; background-color: var(--n-color-embedded); }
+.auth-links { line-height: 22.4px; padding-top: 0; white-space: nowrap; }
+.auth-links a { color: #6b7280; font-size: 14px; text-decoration: underline; }
+.language-button.n-button { height: 30px; }
+.email-suffix { flex: 1; min-width: auto; }
+.config-error { margin-bottom: 20px; }
+.dashboard-boundary { max-width: 600px; padding: 32px; background: white; border-radius: 6px; }
+.is-dark .dashboard-boundary { background: #18181c; color: rgba(255,255,255,.82); }
+.terms .n-checkbox { font-size: 16px; line-height: 1.6; }

@@ -1,0 +1,22 @@
+{
+  "name": "sevenboard-frontends",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["user", "admin", "packages/*"],
+  "engines": {"node": ">=22.12.0"},
+  "devDependencies": {"@vue/compiler-sfc": "3.5.44", "typescript": "6.0.3"},
+  "overrides": {"typescript": "$typescript"},
+  "scripts": {
+    "dev:user": "npm run dev --workspace @sevenboard/user",
+    "dev:admin": "npm run dev --workspace @sevenboard/admin",
+    "build:user": "npm run build --workspace @sevenboard/user",
+    "build:admin": "npm run build --workspace @sevenboard/admin",
+    "typecheck": "npm run typecheck --workspace @sevenboard/user",
+    "typecheck:admin": "npm run typecheck --workspace @sevenboard/admin",
+    "test:api": "node --experimental-strip-types --test packages/api/tests/*.test.ts",
+    "test:admin-api": "node --experimental-strip-types --test packages/admin-api/tests/*.test.ts",
+    "test:admin": "node --experimental-strip-types --test admin/tests/*.test.ts",
+    "test:user": "node --test user/tests/*.test.mjs"
+  }
+}

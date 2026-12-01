@@ -1,0 +1,146 @@
+{
+  "contract": "rev3-ez-build",
+  "kind": "ez_modern_browser_csp_transform_manifest",
+  "archive": {
+    "name": "ez-theme-1.0.0.zip",
+    "size": 2109493,
+    "sha256": "506f2db14cac47544df2560d4f44bc9664d2cd294e26567644d9c089cdf470bb"
+  },
+  "transform_file": {
+    "path": "tools/theme/build_csp_ez.mjs",
+    "size": 17764,
+    "sha256": "3b5a2fbf1b0e96cb376064ce974d1c23d213afb2101c4c127f524ac57ca5fa16"
+  },
+  "source_audit": {
+    "path": "tools/theme/step2_csp_ez.audit.log",
+    "note": "Prior audit predates modern-browser contract and searched constructor sites only. Full re-audit found bare Function at byte 315075 in module 89429; its 59-byte fallback is a separate patch below.",
+    "byte_offsets_zero_based": true,
+    "new_function_offsets": {
+      "5678": [
+        532557
+      ],
+      "6432": [
+        222424
+      ],
+      "index": [
+        2894
+      ]
+    },
+    "bare_function_offsets": {
+      "6432": [
+        315075
+      ]
+    }
+  },
+  "scope": {
+    "modern_browser_only": true,
+    "node_compatibility_required": false,
+    "private_configuration_extracted": false,
+    "bundle_executed_by_builder": false
+  },
+  "assets": [
+    {
+      "source": {
+        "entry": "static/js/5678.db485585.js",
+        "size": 1028151,
+        "sha256": "e193fab7af838fb127cb26e7c7cd6a5fc2aae9469d1e5a5ba30eedee3e5430ff"
+      },
+      "output": {
+        "path": "web/ez-theme/static/js/5678.db485585.js",
+        "size": 1028080,
+        "sha256": "bce573dd3f140037150cae74eb2eccd13edd5fa92c7a5cb04ba48e1fdfeac82b"
+      },
+      "patches": [
+        {
+          "id": "register_map_json_only",
+          "count": 1,
+          "source_offset": 532485,
+          "anchor_before_size": 107,
+          "anchor_before_sha256": "26ce8408a4fb29f17b6972281f009d6dddd49f982340f536a3673e43fc4b597a",
+          "replacement_size": 36,
+          "replacement_sha256": "ce51e2648e39ad2eca2cdd4b43fb2f802c40f15200ef16ff42bc1b0ba6dd4d27",
+          "context_window": 400,
+          "context_before_sha256": "53dd7cae4a583a4fe27b3eb53e794e44c850e9e7e9a7ba1ba1fea37cea97a64f",
+          "context_after_sha256": "0d295d0d6766e5a5c792f4bc31db4bb64517a7c02a76ed39daa242f84e882692",
+          "description": "Modern browser registerMap: JSON.parse strings only; preserve non-string identity and JSON.parse exceptions."
+        }
+      ]
+    },
+    {
+      "source": {
+        "entry": "static/js/6432.db485585.js",
+        "size": 469764,
+        "sha256": "99612485b817b1c3e8bc85fb5d547123b377b139f68a34fbc55551df110cae52"
+      },
+      "output": {
+        "path": "web/ez-theme/static/js/6432.db485585.js",
+        "size": 469704,
+        "sha256": "f4ec89fb2344ccd8dc21d1e37a4fb0e31c01d1f394fd8a2ae7a6aff8248697c6"
+      },
+      "patches": [
+        {
+          "id": "i18n_jt_to_existing_ast_interpreter",
+          "count": 1,
+          "source_offset": 222386,
+          "anchor_before_size": 86,
+          "anchor_before_sha256": "9facebe21897f85ba21becfe4bab527ee2958d00a8751ef8a83a33c3cc1a0af9",
+          "replacement_size": 85,
+          "replacement_sha256": "8f1f1614b85b81472a059a366a863c7af18a44ef3f68aa856352ffa4446c4b3e",
+          "context_window": 400,
+          "context_before_sha256": "061d872d7b0bfc79c251e341cc7e88f1ed8bca7f276df3a9289c2d01ddeba926",
+          "context_after_sha256": "df223474c9894ed801bcf550379ed32b6059bc373f9b56359e470c239ba1416d",
+          "description": "Use existing official JIT AST + It interpreter. Preserve surrounding type guard, warnHtmlMessage, onCacheKey, cache lookup, detectError and successful caching; retain compiler wiring."
+        },
+        {
+          "id": "remove_node_dynamic_require_fallback",
+          "count": 1,
+          "source_offset": 315064,
+          "anchor_before_size": 59,
+          "anchor_before_sha256": "8235f6ecd719892c753b5a28200fa9f82b1419c698953554d559ad91a60ab02e",
+          "replacement_size": 0,
+          "replacement_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "context_window": 400,
+          "context_before_sha256": "6dde084dc747141ff332dbf79003fc3e56ec9b2049191ac92ebd1c25b0d86b39",
+          "context_after_sha256": "0c7322e9e613b8d322927882b90a2692ecf7b048850f06774ae2aed1d2dcc583",
+          "description": "Modern browsers only: delete the 59-byte Node-guarded dynamic require fallback; retain Node guard and process.getBuiltinModule try/catch. Node compatibility is not required."
+        }
+      ]
+    },
+    {
+      "source": {
+        "entry": "static/js/index.db485585.js",
+        "size": 6194,
+        "sha256": "53e48ce0a040b4760d2a072671dd8ac09e32536caf3d579deaece9f14bef5c07"
+      },
+      "output": {
+        "path": "web/ez-theme/static/js/index.db485585.js",
+        "size": 6174,
+        "sha256": "6290efe89e30111816a2213124da4a707ac7e3f136ccb36f63d71f296289349a"
+      },
+      "patches": [
+        {
+          "id": "webpack_explicit_browser_global",
+          "count": 1,
+          "source_offset": 2813,
+          "anchor_before_size": 164,
+          "anchor_before_sha256": "c5236753d89221229786fcdef9efb5c403d91e92e9a29cbd425ee7cd4fdbe24a",
+          "replacement_size": 144,
+          "replacement_sha256": "e901f0ba414252355b9bf05781b9073c045806250459c5f5b5396abf32995d21",
+          "context_window": 400,
+          "context_before_sha256": "d235b92f2ef4c262edec658224c3e3cd545130c26bede53793c4708a74f52186",
+          "context_after_sha256": "c846e3187f499b7c88680ba8912239be2e625fd8b960c62b50b1bade57a2b608",
+          "description": "Discover globalThis, then explicit self/window, without dynamic code or implicit this."
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "differing_regions": 4,
+    "output_new_function_count": 0,
+    "output_bare_function_call_count": 0,
+    "output_eval_count": 0,
+    "deterministic": true,
+    "intlify_wiring_unchanged": true,
+    "browser_acceptance": false
+  }
+}
